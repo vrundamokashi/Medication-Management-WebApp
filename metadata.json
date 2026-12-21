@@ -1,0 +1,8 @@
+{
+  "name": "Remix MediCare – Smart Medication Management System",
+  "description": "Smart Medication Management System PWA for Anand Yatri Old Age Home, Belagavi. Manages residents, prescriptions, daily dose schedules, inventory batches, automatic reorders, and shift handovers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
